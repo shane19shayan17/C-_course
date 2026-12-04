@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="C++ Fundamentals for Electrical Engineering">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#0e5a6b"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#g)"/>
+<g fill="none" stroke="#5eead4" stroke-width="2" opacity="0.45">
+<path d="M0 46H150l30 30H250"/><path d="M0 254H110l40-40H260"/><path d="M1200 60H1060l-30 30H950"/><path d="M1200 240H1090l-34-34H960"/>
+<path d="M830 268h60l8-12 14 24 14-24 14 24 14-24 8 12h70"/></g>
+<g fill="#5eead4" opacity="0.8"><circle cx="250" cy="76" r="5"/><circle cx="260" cy="214" r="5"/><circle cx="950" cy="90" r="5"/><circle cx="960" cy="206" r="5"/></g>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="600" y="132" font-size="68" font-weight="700" fill="#ffffff">C++ Fundamentals</text>
+<text x="600" y="180" font-size="28" fill="#a7f3d0">for Electrical Engineering Students</text>
+<text x="600" y="226" font-size="19" fill="#cbd5e1" font-family="Consolas, Menlo, monospace">first program → memory → ready for OOP</text></g>
+</svg>
