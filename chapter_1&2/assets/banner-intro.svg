@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Chapters 1 and 2: Programming and C++ Introduction">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1040"/><stop offset="1" stop-color="#0e5a6b"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#g)"/>
+<g fill="#5eead4" opacity="0.35" font-family="Consolas, Menlo, monospace" font-size="18">
+<text x="40" y="50">01000011 00101011 00101011</text><text x="40" y="270">#include &lt;iostream&gt;</text>
+<text x="860" y="50">int main() { ... }</text><text x="900" y="270">10110000 00000101</text></g>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="600" y="95" font-size="22" fill="#a7f3d0" letter-spacing="6">CHAPTERS 1 &amp; 2</text>
+<text x="600" y="158" font-size="58" font-weight="700" fill="#ffffff">Meet Programming and C++</text>
+<text x="600" y="206" font-size="25" fill="#cbd5e1">what code is, why it still matters, and how to set up your machine</text></g>
+</svg>
