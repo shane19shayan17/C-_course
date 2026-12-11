@@ -23,7 +23,7 @@
 
 | | |
 |---|---|
-| 🎓 **Audience** | Electrical engineering students |
+| 🎓 **Audience** | Everyone & engineering students |
 | 🧩 **Prerequisites** | Basic computer skills. No programming experience needed |
 | ⚙️ **Language standard** | C++17 |
 | 🛠️ **Tools** | `g++` compiler and VS Code |
